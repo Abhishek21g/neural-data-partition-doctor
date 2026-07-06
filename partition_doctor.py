@@ -144,6 +144,15 @@ def cmd_report(args: argparse.Namespace) -> int:
             "fetch_df_by_partition": {
                 "use_batching": plan.use_batching,
                 "batch_size": plan.recommended_batch_size,
+                "codegen": (
+                    "fetch_df_by_partition(\n"
+                    "    dt=delta_table,\n"
+                    f"    partition={json.dumps(manifest.get('partition', {}))},\n"
+                    "    schema=table_schema,\n"
+                    f"    use_batching={str(plan.use_batching)},\n"
+                    f"    batch_size={plan.recommended_batch_size},\n"
+                    ")"
+                ),
             },
             "deltalake_table": {
                 "schema_version": args.schema_version,
@@ -153,6 +162,58 @@ def cmd_report(args: argparse.Namespace) -> int:
     out = Path(args.output) if args.output else Path("partition-report.json")
     out.write_text(json.dumps(report, indent=2) + "\n")
     print(f"Wrote {out}")
+    return 0
+
+
+def cmd_promote(args: argparse.Namespace) -> int:
+    """Print outreach-ready summary linking PRs and demo."""
+    manifest = load_manifest(Path(args.manifest)) if args.manifest else None
+    plan = (
+        plan_partition(
+            partition=manifest.get("partition", {}),
+            files=manifest.get("files", []),
+            schema=manifest.get("schema", {}),
+        )
+        if manifest
+        else None
+    )
+
+    lines = [
+        "Neural data infra contribution (third-party, not affiliated):",
+        f"- Schema versioning PR: {args.schema_pr}",
+        f"- Partition batching PR: {args.batch_pr}",
+        f"- Live demo: {args.demo_url}",
+        f"- Product repo: {args.repo_url}",
+    ]
+    if plan:
+        lines.append(
+            f"- Example partition: {plan.file_count} files, "
+            f"batching={'on' if plan.use_batching else 'off'}, "
+            f"est. peak {plan.peak_memory_all_at_once_bytes // (1024 * 1024)} MiB"
+        )
+    print("\n".join(lines))
+    return 0
+
+
+def cmd_codegen(args: argparse.Namespace) -> int:
+    manifest = load_manifest(Path(args.manifest))
+    plan = plan_partition(
+        partition=manifest.get("partition", {}),
+        files=manifest.get("files", []),
+        schema=manifest.get("schema", {}),
+        batch_size=args.batch_size,
+    )
+    snippet = (
+        "from datarepo.core.tables.deltalake_table import fetch_df_by_partition\n\n"
+        "df = fetch_df_by_partition(\n"
+        "    dt=delta_table,\n"
+        f"    partition={json.dumps(manifest.get('partition', {}))},\n"
+        "    schema=table_schema,\n"
+        f"    use_batching={str(plan.use_batching)},\n"
+        f"    batch_size={plan.recommended_batch_size},\n"
+        ")"
+    )
+    print(snippet)
     return 0
 
 
@@ -181,6 +242,31 @@ def build_parser() -> argparse.ArgumentParser:
     report_p.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
     report_p.add_argument("--schema-version", help="Optional schema version label")
     report_p.set_defaults(func=cmd_report)
+
+    codegen_p = sub.add_parser("codegen", help="Print fetch_df_by_partition call snippet")
+    codegen_p.add_argument("manifest", help="JSON manifest with partition, files, schema")
+    codegen_p.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
+    codegen_p.set_defaults(func=cmd_codegen)
+
+    promote_p = sub.add_parser("promote", help="Print outreach blurb for PRs + demo")
+    promote_p.add_argument("manifest", nargs="?", help="Optional manifest for stats")
+    promote_p.add_argument(
+        "--schema-pr",
+        default="https://github.com/neuralinkcorp/datarepo/pull/54",
+    )
+    promote_p.add_argument(
+        "--batch-pr",
+        default="https://github.com/neuralinkcorp/datarepo/pull/55",
+    )
+    promote_p.add_argument(
+        "--demo-url",
+        default="https://enaguthi.com/neuralink-data-doctor/site/",
+    )
+    promote_p.add_argument(
+        "--repo-url",
+        default="https://github.com/Abhishek21g/neural-data-partition-doctor",
+    )
+    promote_p.set_defaults(func=cmd_promote)
 
     return parser
 
