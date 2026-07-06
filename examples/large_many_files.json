@@ -1,0 +1,416 @@
+{
+  "partition": {
+    "implant_id": 1234,
+    "session": "2024-05-21"
+  },
+  "schema": {
+    "implant_id": "int64",
+    "session": "string",
+    "timestamp_us": "int64",
+    "electrode": "int32",
+    "spike_count": "int32",
+    "waveform": "large_string"
+  },
+  "files": [
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0000.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0001.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0002.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0003.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0004.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0005.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0006.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0007.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0008.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0009.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0010.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0011.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0012.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0013.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0014.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0015.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0016.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0017.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0018.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0019.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0020.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0021.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0022.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0023.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0024.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0025.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0026.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0027.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0028.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0029.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0030.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0031.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0032.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0033.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0034.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0035.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0036.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0037.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0038.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0039.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0040.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0041.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0042.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0043.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0044.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0045.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0046.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0047.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0048.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0049.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0050.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0051.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0052.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0053.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0054.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0055.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0056.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0057.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0058.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0059.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0060.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0061.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0062.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0063.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0064.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0065.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0066.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0067.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0068.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0069.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0070.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0071.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0072.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0073.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0074.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0075.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0076.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0077.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0078.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0079.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0080.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0081.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0082.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0083.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0084.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0085.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0086.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0087.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0088.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0089.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0090.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0091.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0092.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0093.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0094.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0095.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0096.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0097.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0098.parquet",
+      "num_rows": 100000
+    },
+    {
+      "path": "implant_id=1234/session=2024-05-21/file-0099.parquet",
+      "num_rows": 100000
+    }
+  ]
+}

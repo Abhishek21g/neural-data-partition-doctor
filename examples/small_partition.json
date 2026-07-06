@@ -1,0 +1,17 @@
+{
+  "partition": {
+    "implant_id": 5956,
+    "date": "2024-04-05"
+  },
+  "schema": {
+    "implant_id": "int64",
+    "date": "string",
+    "channel": "int32",
+    "sample_value": "float32"
+  },
+  "files": [
+    {"path": "implant_id=5956/date=2024-04-05/part-00000.parquet", "num_rows": 50000},
+    {"path": "implant_id=5956/date=2024-04-05/part-00001.parquet", "num_rows": 48000},
+    {"path": "implant_id=5956/date=2024-04-05/part-00002.parquet", "num_rows": 52000}
+  ]
+}

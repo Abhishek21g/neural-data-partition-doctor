@@ -1,0 +1,14 @@
+{
+  "partition": {"implant_id": 1234, "session": "2024-05-21"},
+  "schema": {
+    "implant_id": "int64",
+    "session": "string",
+    "timestamp_us": "int64",
+    "electrode": "int32",
+    "spike_count": "int32",
+    "waveform": "large_string"
+  },
+  "files": [
+    {"path": "implant_id=1234/session=2024-05-21/file-000.parquet", "num_rows": 100000}
+  ]
+}
